@@ -10,7 +10,7 @@ Input:
    t, time period in years
    r, annual rate of interest
 Output
-   simple interest = p*r*t
+   simple interest = p*t*r
 ```
 
 _© 2022 XYZ, Inc._
